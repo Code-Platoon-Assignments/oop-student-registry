@@ -42,6 +42,14 @@ class Student:
         else:
             print(f"That is not a valid grade. Please verify it is between 9th and 12th grades. It should have the grade number followed by th.")
 
+    def advance(self, years_advanced = True):
+        grade_num =  
+        if years_advanced == True:
+            if self._grade == "12th":
+                print(f"Congrats {self._name}, you've graduated!")
+            else:
+                _new_grade = re.sub(r'\d\d', r'\d\d' + 1, self._grade, flags=re.IGNORECASE)
+
 student1 = Student("TonySoprano", 14, "11th")
 student2 = Student("WildBill", 13, "9th")
 student3 = Student("DocMcStuffins", 14, "2nd")
