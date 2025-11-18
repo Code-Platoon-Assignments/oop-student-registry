@@ -2,7 +2,7 @@ import re
 
 class Student:
     
-    def __init__(self, _name, _age= 13, _grade = "12th"):
+    def __init__(self, name, age= 13, grade = "12th"):
         self._name = _name
         self._age = _age
         self._grade = _grade
